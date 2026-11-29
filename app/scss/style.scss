@@ -393,3 +393,54 @@ body {
 }
 
 
+.our-advantages {
+    background-color: vars.$color-accent;
+    color: vars.$color-text-accent;
+    &__wrapper {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+
+    }
+    &__img {
+        position: absolute;
+top: -83px;
+left: 40px;
+max-height: 460px;
+
+    }
+    &__inner {
+        padding: 60px 18px 60px 0;
+        margin-left: auto;
+        max-height: 377px;
+
+    }
+    &__title {
+        text-transform: uppercase;
+        @extend%lora-400;
+        font-size: 45px;
+        margin-bottom: 50px;
+    }
+    &__list {
+        column-count: 2;
+        column-gap: 80px;
+        
+    }
+    &__item {
+        margin-bottom: 30px;
+        position: relative;
+    }
+    &__item::before {
+                    content: "";
+    position: absolute;
+    color: #fff;
+    left: -15px; 
+    top: 50%; 
+    width: 6px;
+    height: 6px;
+    background-color: #fff;
+    border-radius: 50%;
+    transform: translateY(-50%);
+        }
+    
+}
