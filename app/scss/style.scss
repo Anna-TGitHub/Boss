@@ -505,3 +505,55 @@ max-height: 460px;
     }
     
 }
+
+
+.appiontment {
+    padding: 50px 0 100px;
+    &__title {
+        text-align: center;
+        font-size: 45px;
+        @extend%lora-400;
+        margin-bottom: 77px;
+        color: vars.$color-heading;
+    }
+    &__box {
+        display: grid;
+        grid-template-columns: 1fr 4fr;
+        gap: 78px;
+    }
+    &__form {
+        width: 540px;
+        display: flex;
+        flex-direction: column;
+
+    }
+    &__form-title {
+        font-size: 40px;
+        @extend%lora-400;
+        margin-bottom: 80px;
+    }
+    &__form-text {
+        @extend%opensans-700;
+    }
+    &__input {
+        margin-bottom: 30px;
+        border: none;
+        border-bottom: 1px solid vars.$color-text-primary;
+        &::placeholder {
+            color: vars.$color-text-primary;
+        }
+    }
+    &__btn {
+        margin-top: auto;
+        background-color: vars.$color-accent;
+        color: vars.$color-text-accent;
+        text-transform: uppercase;
+        padding: 12px;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+        
+
+    }
+    &__img {}
+}
