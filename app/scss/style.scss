@@ -513,13 +513,13 @@ max-height: 460px;
         text-align: center;
         font-size: 45px;
         @extend%lora-400;
-        margin-bottom: 77px;
+        margin-bottom: 50px;
         color: vars.$color-heading;
     }
     &__box {
         display: grid;
-        grid-template-columns: 1fr 4fr;
-        gap: 78px;
+        grid-template-columns: 1fr 580px;
+        gap: 60px;
     }
     &__form {
         width: 540px;
@@ -534,17 +534,20 @@ max-height: 460px;
     }
     &__form-text {
         @extend%opensans-700;
+        margin-bottom: 30px;
     }
     &__input {
-        margin-bottom: 30px;
+        margin-bottom: 15px;
         border: none;
         border-bottom: 1px solid vars.$color-text-primary;
+        padding-bottom: 10px;
         &::placeholder {
             color: vars.$color-text-primary;
         }
     }
     &__btn {
-        margin-top: auto;
+        margin-top: 42px;
+        margin-bottom: 0;
         background-color: vars.$color-accent;
         color: vars.$color-text-accent;
         text-transform: uppercase;
@@ -552,8 +555,12 @@ max-height: 460px;
         border: none;
         border-radius: 3px;
         cursor: pointer;
+
         
 
     }
-    &__img {}
+    &__img {
+          
+            
+    }
 }
