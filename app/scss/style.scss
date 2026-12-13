@@ -559,8 +559,43 @@ max-height: 460px;
         
 
     }
-    &__img {
-          
-            
-    }
 }
+
+
+.all-collection-top {
+  
+   min-height: 100vh;
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+}
+
+
+.all-collection-main {
+   .breadcrumbs {
+    padding-top: 50px;
+  }
+}
+
+
+.breadcrumbs {
+padding: 30px 0 80px;
+
+    &__list {
+        display: flex;
+        gap: 14px;
+        color: vars.$color-text-primary;
+        font-size: 16px;
+    }
+    &__items {
+        position: relative;
+        
+    }
+    &__items + .breadcrumbs__items::before {
+         content: "/";
+         position: absolute;
+         left: -9px;
+        }
+}
+
+
