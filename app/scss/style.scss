@@ -599,3 +599,50 @@ padding: 30px 0 80px;
 }
 
 
+.all-collection {
+    padding-bottom: 100px;
+    &__title {}
+    &__inner {
+        display: grid;
+                grid-template-areas:    "cc cc ca cb"
+                                        "cc cc da db"
+                                        "ea eb ee ee"
+                                        "fa fb ee ee" 
+                                        "aa ab ba bb";
+        gap: 40px;
+    }
+    &__item {
+        
+        &:nth-child(1) {grid-area: cc;}
+        &:nth-child(2) {grid-area: ca;}
+        &:nth-child(3) {grid-area: cb;}
+        &:nth-child(4) {grid-area: da;
+       }
+        &:nth-child(5) {grid-area: db;
+       }
+        &:nth-child(6) {grid-area: ea;
+        margin-top: -130px;}
+        &:nth-child(7) {grid-area: eb;
+        margin-top: -130px;}
+        &:nth-child(8) {grid-area: ee;}
+        &:nth-child(9) {grid-area: fa;}
+        &:nth-child(10) {
+            grid-area: fb;
+        }
+        &:nth-child(11) {
+            grid-area: aa;
+        }
+        &:nth-child(12) {grid-area: ab;}
+        &:nth-child(13) {grid-area: ba;}
+        &:nth-child(14) {grid-area: bb;}
+    }
+    &__like {
+        position: absolute;
+        top: 10px;
+        right: 6px;
+        background-color: transparent;
+        border: none;
+        padding: 0;
+    }
+}
+
