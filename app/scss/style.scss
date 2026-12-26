@@ -67,13 +67,12 @@ body {
     display: inline-block;
 }
 
-.container {
-}
+
 .footer {
         color: vars.$color-text-accent;
         font-size: 16px;
         background-color: vars.$color-accent;
-    &__menu {}
+    
     &__menu-list {
         display: flex;
         justify-content: space-between;
@@ -94,13 +93,16 @@ body {
         padding-right: 124px;
         padding-bottom: 50px;
     }
-    &__element {}
     &__element-title {
         opacity: 50%;
         margin-bottom: 20px;
     }
     &__element-list {
         margin-bottom: 5px;
+    }
+    &__social-list {
+        display: flex;
+        gap:10px;
     }
     &__form {
         width: 250px;
@@ -124,13 +126,7 @@ body {
         right: 0;
         @extend %button-reset;
     }
-}
-.logo {
-    &__img {}
-}
 
-
-.footer {
     &__bottom {
         background-color: vars.$color-heading;
         font-size: 11px;
@@ -155,6 +151,10 @@ body {
             left: -21px;
 
         }
+    }
+
+    &__social-link {
+        stroke: #fff;
     }
 }
 
